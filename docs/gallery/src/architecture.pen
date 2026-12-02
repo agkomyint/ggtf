@@ -1,0 +1,1288 @@
+{
+  "components": [],
+  "compositing": {
+    "color_space": "srgb8",
+    "engine": 1
+  },
+  "fonts": [],
+  "format": "pentool",
+  "image_assets": {},
+  "name": "architecture",
+  "pages": [
+    {
+      "canvas": {
+        "background": "#05090A",
+        "height": 1600,
+        "width": 2400
+      },
+      "id": "page-1",
+      "layers": [
+        {
+          "id": "layer-1",
+          "locked": false,
+          "name": "Layer 1",
+          "nodes": [
+            {
+              "height": 1600.0,
+              "id": "bgbase",
+              "kind": "rect",
+              "radius_x": 0.0,
+              "radius_y": 0.0,
+              "style": {
+                "fill": {
+                  "fallback": "#05090A"
+                },
+                "stroke": {
+                  "fallback": "none"
+                },
+                "stroke_width": {
+                  "fallback": 0.0
+                }
+              },
+              "width": 2400.0,
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "clipping": {
+                "base": "bgbase"
+              },
+              "fill": {
+                "cx": 1900,
+                "cy": 150,
+                "kind": "radial",
+                "radius": 1500,
+                "stops": [
+                  {
+                    "color": "#0F3A24",
+                    "position": 0
+                  },
+                  {
+                    "color": "#071410",
+                    "position": 0.55
+                  },
+                  {
+                    "color": "#05090A",
+                    "position": 1
+                  }
+                ]
+              },
+              "height": 1600.0,
+              "id": "glow",
+              "kind": "fill",
+              "width": 2400.0,
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "HOW IT WORKS",
+              "font_family": "Consolas",
+              "font_size": 30.0,
+              "font_weight": 400,
+              "height": 40.0,
+              "id": "kicker",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "HOW IT WORKS",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 1500.0,
+              "x": 120.0,
+              "y": 100.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "A full network stack, and the only wire is air",
+              "font_family": "Segoe UI",
+              "font_size": 72.0,
+              "font_weight": 700,
+              "height": 90.0,
+              "id": "title",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "A full network stack, and the only wire is air",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 2160.0,
+              "x": 120.0,
+              "y": 187.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Below the app, everything is Rust compiled to WebAssembly, in a browser tab.",
+              "font_family": "Segoe UI",
+              "font_size": 38.0,
+              "font_weight": 400,
+              "height": 60.0,
+              "id": "sub",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Below the app, everything is Rust compiled to WebAssembly, in a browser tab.",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 2160.0,
+              "x": 120.0,
+              "y": 253.0
+            },
+            {
+              "align": "right",
+              "anchor": "top",
+              "content": "GGTF",
+              "font_family": "Consolas",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "brand",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "GGTF",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 300.0,
+              "x": 1980.0,
+              "y": 106.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "DEVICE A",
+              "font_family": "Consolas",
+              "font_size": 34.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "devA",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "DEVICE A",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 800.0,
+              "x": 150.0,
+              "y": 354.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA0",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 380.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Spirits",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Spirits",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 438.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "sandboxed apps · SDK · Ed25519 signatures",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "sandboxed apps · SDK · Ed25519 signatures",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 484.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA1",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 540.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "GGTP + GhostDB",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "GGTP + GhostDB",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 598.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "CoAP-style requests · Lamport-clock sync",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "CoAP-style requests · Lamport-clock sync",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 644.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA2",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 700.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Link",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Link",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 758.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "line test · ARQ · X25519 · ChaCha20-Poly1305",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "line test · ARQ · X25519 · ChaCha20-Poly1305",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 804.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA3",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 860.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Framing",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Framing",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 918.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Reed-Solomon with erasures · CRC-16 / CRC-32",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Reed-Solomon with erasures · CRC-16 / CRC-32",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 964.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA4",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 1020.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Modem + ML",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Modem + ML",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 1078.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "16-tone MFSK × 2 · chirp sync · tiny MLP",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "16-tone MFSK × 2 · chirp sync · tiny MLP",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 1124.0
+            },
+            {
+              "height": 136.0,
+              "id": "lA5",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 150.0,
+              "y": 1180.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Audio",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltA5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Audio",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 1238.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "AudioWorklet ⇄ Worker · 3 bands, 0.5–18 kHz",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldA5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "AudioWorklet ⇄ Worker · 3 bands, 0.5–18 kHz",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 182.0,
+              "y": 1284.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "DEVICE B",
+              "font_family": "Consolas",
+              "font_size": 34.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "devB",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "DEVICE B",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 354.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB0",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 380.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Spirits",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Spirits",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 438.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "sandboxed apps · SDK · Ed25519 signatures",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "sandboxed apps · SDK · Ed25519 signatures",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 484.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB1",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 540.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "GGTP + GhostDB",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "GGTP + GhostDB",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 598.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "CoAP-style requests · Lamport-clock sync",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "CoAP-style requests · Lamport-clock sync",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 644.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB2",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 700.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Link",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Link",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 758.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "line test · ARQ · X25519 · ChaCha20-Poly1305",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "line test · ARQ · X25519 · ChaCha20-Poly1305",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 804.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB3",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 860.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Framing",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Framing",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 918.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Reed-Solomon with erasures · CRC-16 / CRC-32",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Reed-Solomon with erasures · CRC-16 / CRC-32",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 964.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB4",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0E2117"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 1020.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Modem + ML",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Modem + ML",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 1078.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "16-tone MFSK × 2 · chirp sync · tiny MLP",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "16-tone MFSK × 2 · chirp sync · tiny MLP",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 1124.0
+            },
+            {
+              "height": 136.0,
+              "id": "lB5",
+              "kind": "rect",
+              "radius_x": 18.0,
+              "radius_y": 18.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0B1A12"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 800.0,
+              "x": 1450.0,
+              "y": 1180.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Audio",
+              "font_family": "Segoe UI",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "ltB5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Audio",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 1238.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "AudioWorklet ⇄ Worker · 3 bands, 0.5–18 kHz",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 44.0,
+              "id": "ldB5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "AudioWorklet ⇄ Worker · 3 bands, 0.5–18 kHz",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 740.0,
+              "x": 1482.0,
+              "y": 1284.0
+            },
+            {
+              "closed": false,
+              "d": "M 1157.5 1198 Q 1132.5 1248 1157.5 1298",
+              "id": "wl0",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8CFF"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "closed": false,
+              "d": "M 1242.5 1198 Q 1267.5 1248 1242.5 1298",
+              "id": "wr0",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8CFF"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "closed": false,
+              "d": "M 1146.25 1153 Q 1098.75 1248 1146.25 1343",
+              "id": "wl1",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8CAA"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "closed": false,
+              "d": "M 1253.75 1153 Q 1301.25 1248 1253.75 1343",
+              "id": "wr1",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8CAA"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "closed": false,
+              "d": "M 1135.0 1108 Q 1065.0 1248 1135.0 1388",
+              "id": "wl2",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "closed": false,
+              "d": "M 1265.0 1108 Q 1335.0 1248 1265.0 1388",
+              "id": "wr2",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 8.0
+                }
+              }
+            },
+            {
+              "align": "center",
+              "anchor": "top",
+              "content": "air",
+              "font_family": "Consolas",
+              "font_size": 44.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "air",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "air",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 400.0,
+              "x": 1000.0,
+              "y": 1444.0
+            },
+            {
+              "closed": false,
+              "d": "M 975 460 L 1425 460",
+              "id": "peer",
+              "kind": "path",
+              "style": {
+                "fill": {
+                  "fallback": "none"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C88"
+                },
+                "stroke_linecap": {
+                  "fallback": "butt"
+                },
+                "stroke_linejoin": {
+                  "fallback": "miter"
+                },
+                "stroke_miterlimit": {
+                  "fallback": 4.0
+                },
+                "stroke_width": {
+                  "fallback": 4.0
+                }
+              }
+            },
+            {
+              "align": "center",
+              "anchor": "top",
+              "content": "peer to peer, no server",
+              "font_family": "Segoe UI",
+              "font_size": 28.0,
+              "font_weight": 400,
+              "height": 40.0,
+              "id": "peert",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "peer to peer, no server",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 500.0,
+              "x": 950.0,
+              "y": 428.0
+            }
+          ],
+          "visible": true
+        }
+      ],
+      "name": "Page 1"
+    }
+  ],
+  "styles": {},
+  "version": 6
+}

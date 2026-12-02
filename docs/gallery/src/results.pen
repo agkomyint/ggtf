@@ -1,0 +1,740 @@
+{
+  "components": [],
+  "compositing": {
+    "color_space": "srgb8",
+    "engine": 1
+  },
+  "fonts": [],
+  "format": "pentool",
+  "image_assets": {},
+  "name": "results",
+  "pages": [
+    {
+      "canvas": {
+        "background": "#05090A",
+        "height": 1600,
+        "width": 2400
+      },
+      "id": "page-1",
+      "layers": [
+        {
+          "id": "layer-1",
+          "locked": false,
+          "name": "Layer 1",
+          "nodes": [
+            {
+              "height": 1600.0,
+              "id": "bgbase",
+              "kind": "rect",
+              "radius_x": 0.0,
+              "radius_y": 0.0,
+              "style": {
+                "fill": {
+                  "fallback": "#05090A"
+                },
+                "stroke": {
+                  "fallback": "none"
+                },
+                "stroke_width": {
+                  "fallback": 0.0
+                }
+              },
+              "width": 2400.0,
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "clipping": {
+                "base": "bgbase"
+              },
+              "fill": {
+                "cx": 1900,
+                "cy": 150,
+                "kind": "radial",
+                "radius": 1500,
+                "stops": [
+                  {
+                    "color": "#0F3A24",
+                    "position": 0
+                  },
+                  {
+                    "color": "#071410",
+                    "position": 0.55
+                  },
+                  {
+                    "color": "#05090A",
+                    "position": 1
+                  }
+                ]
+              },
+              "height": 1600.0,
+              "id": "glow",
+              "kind": "fill",
+              "width": 2400.0,
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "MEASURED",
+              "font_family": "Consolas",
+              "font_size": 30.0,
+              "font_weight": 400,
+              "height": 40.0,
+              "id": "kicker",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "MEASURED",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 1500.0,
+              "x": 120.0,
+              "y": 100.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Real numbers, real air",
+              "font_family": "Segoe UI",
+              "font_size": 72.0,
+              "font_weight": 700,
+              "height": 90.0,
+              "id": "title",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Real numbers, real air",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 2160.0,
+              "x": 120.0,
+              "y": 187.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Measured over a real speaker and microphone, and in a 21-room benchmark with fixed seeds.",
+              "font_family": "Segoe UI",
+              "font_size": 38.0,
+              "font_weight": 400,
+              "height": 60.0,
+              "id": "sub",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Measured over a real speaker and microphone, and in a 21-room benchmark with fixed seeds.",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 2160.0,
+              "x": 120.0,
+              "y": 253.0
+            },
+            {
+              "align": "right",
+              "anchor": "top",
+              "content": "GGTF",
+              "font_family": "Consolas",
+              "font_size": 40.0,
+              "font_weight": 700,
+              "height": 50.0,
+              "id": "brand",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "GGTF",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 300.0,
+              "x": 1980.0,
+              "y": 106.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile0",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 150.0,
+              "y": 340.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "0",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "0",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 560.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "damaged frames accepted",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "damaged frames accepted",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 682.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "across 2,520 benchmark frames",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm0",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "across 2,520 benchmark frames",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 742.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile1",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 870.0,
+              "y": 340.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "28 s",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "28 s",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 560.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "to share a signed app",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "to share a signed app",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 682.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "1,214 B over a real speaker\nand mic",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm1",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "1,214 B over a real speaker and mic",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 742.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile2",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 1590.0,
+              "y": 340.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "~30 s",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "~30 s",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 560.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "to start a live game",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "to start a live game",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 682.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "pairing and key exchange\nincluded",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm2",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "pairing and key exchange included",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 742.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile3",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 150.0,
+              "y": 940.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "1.2 s",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "1.2 s",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 1160.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "to beam a link",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "to beam a link",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 1282.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "Haunted QR, real air, Turbo",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm3",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "Haunted QR, real air, Turbo",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 200.0,
+              "y": 1342.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile4",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 870.0,
+              "y": 940.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "90.0%",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "90.0%",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 1160.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "frames decoded with ML",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "frames decoded with ML",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 1282.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "vs 86.9% classic, 21 rooms",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm4",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "vs 86.9% classic, 21 rooms",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 920.0,
+              "y": 1342.0
+            },
+            {
+              "height": 540.0,
+              "id": "tile5",
+              "kind": "rect",
+              "radius_x": 28.0,
+              "radius_y": 28.0,
+              "style": {
+                "fill": {
+                  "fallback": "#0C1D14"
+                },
+                "stroke": {
+                  "fallback": "#5BEA8C55"
+                },
+                "stroke_width": {
+                  "fallback": 2.0
+                }
+              },
+              "width": 660.0,
+              "x": 1590.0,
+              "y": 940.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "88",
+              "font_family": "Consolas",
+              "font_size": 150.0,
+              "font_weight": 700,
+              "height": 190.0,
+              "id": "big5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "88",
+              "style": {
+                "fill": {
+                  "fallback": "#5BEA8C"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 1160.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "automated tests",
+              "font_family": "Segoe UI",
+              "font_size": 42.0,
+              "font_weight": 700,
+              "height": 60.0,
+              "id": "lab5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "automated tests",
+              "style": {
+                "fill": {
+                  "fallback": "#FFFFFF"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 1282.0
+            },
+            {
+              "align": "left",
+              "anchor": "top",
+              "content": "40 Rust + 48 Bun, plus Chrome\nend-to-end",
+              "font_family": "Segoe UI",
+              "font_size": 32.0,
+              "font_weight": 400,
+              "height": 90.0,
+              "id": "sm5",
+              "italic": false,
+              "kind": "text",
+              "line_height": 1.2,
+              "overflow": "visible",
+              "source_content": "40 Rust + 48 Bun, plus Chrome end-to-end",
+              "style": {
+                "fill": {
+                  "fallback": "#A7B3AD"
+                }
+              },
+              "vertical_align": "top",
+              "width": 580.0,
+              "x": 1640.0,
+              "y": 1342.0
+            }
+          ],
+          "visible": true
+        }
+      ],
+      "name": "Page 1"
+    }
+  ],
+  "styles": {},
+  "version": 6
+}
